@@ -1,7 +1,7 @@
 # MCE — meta-learning decision-tree expert for joint (k, distance) selection
 
 Code accompanying the paper *A Meta-Learning Profile Regressor for Jointly Selecting the Number
-of Clusters and the Distance Metric in Clustering*, submitted to Expert Systems and Applications.
+of Clusters and the Distance Metric in Clustering*, submitted to *Expert Systems and Applications*.
 
 ## Quick start (Google Colab)
 Open `colab_run.ipynb`, upload `mce_project.zip`, run the cells top to bottom.
